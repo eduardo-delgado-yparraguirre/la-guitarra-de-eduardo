@@ -1,31 +1,24 @@
-{title: Oye Mi Amor}
-{artist: Maná}
-{genre: Rock en español}
-{language: es}
-{source: https://sites.google.com/view/eduardodelgado/mana-oye-mi-amor}
 
-(Estrofa)
-Bm / Bm / Bm / A
 
-No sabes como te deseo
-no sabes como te he soñado
-si tu supieras que me muero
-por tu amor y por tus labios
+{comment: Estrofa}
+[Bm]No sabes como te deseo
+[Bm]no sabes como te he soñado
+[Bm]si tu supieras que me muero
+[A]por tu amor y por tus labios
 
-Si tu supieras que soy sincero
-que yo soy derecho y no te fallo
-si tu supieras lo que te quiero
-podría darte todo hasta mis ojos
+[Bm]Si tu supieras que soy sincero
+[Bm]que yo soy derecho y no te fallo
+[Bm]si tu supieras lo que te quiero
+[A]podría darte todo hasta mis ojos
 
-(Pre-Coro)
-
+{comment: Pre-Coro}
 [A]Pero tu ya tien[Bm]es otro
 [A]un tipo frio y [Bm]aburrido
 [A]un tonto que [G]es un reprimido
 [G]eso no te [A]pega a ti
 [G]no te [A]va.
 
-(Coro)
+{comment: Coro}
 [D]Oye mi [A]amor
 [Bm]no me digas [G]que no
 [D]y va[A]mos [G]junta[A]ndo las almas
@@ -33,15 +26,24 @@ podría darte todo hasta mis ojos
 [Bm]no me digas [G]que no
 [D]y va[A]mos [G]ju[A]ntando los cuerpos.
 
-(Estrofa)
-Bm / Bm / Bm / A
-
-Conmigo tu alucinarias (como no)
-conmigo tu hasta el fin de el mundo
-contigo yo me perderia
-contigo yo quiero todo
+{comment: Estrofa}
+[Bm]Conmigo tu alucinarias (como no)
+[Bm]conmigo tu hasta el fin de el mundo
+[Bm]contigo yo me perderia
+[A]contigo yo quiero todo
 y nada a medias.
 
-(Pre-Coro): denuevo
+{comment: Pre-Coro}
+[A]Pero tu ya tien[Bm]es otro
+[A]un tipo frio y [Bm]aburrido
+[A]un tonto que [G]es un reprimido
+[G]eso no te [A]pega a ti
+[G]no te [A]va.
 
-(Coro): denuevo
+{comment: Coro}
+[D]Oye mi [A]amor
+[Bm]no me digas [G]que no
+[D]y va[A]mos [G]junta[A]ndo las almas
+[D]oye mi am[A]or
+[Bm]no me digas [G]que no
+[D]y va[A]mos [G]ju[A]ntando los cuerpos.

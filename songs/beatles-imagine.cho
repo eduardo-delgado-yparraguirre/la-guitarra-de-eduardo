@@ -1,55 +1,43 @@
-{title: Imagine}
-{artist: John Lennon}
-{genre: Pop}
-{language: en}
-{source: https://sites.google.com/view/eduardodelgado/beatles-imagine}
 
-[C] - [Cmaj7] - [F]
 
-Imagine there's no heaven
-It's easy if you try
-No hell below us
-Above us only sky
+{comment: Intro}
+[C] [Cmaj7] [F]  [C] [Cmaj7] [F]
 
-[F] - [Am] - [Dm] - [G] - [G7]
+{comment: Verse 1}
+[C]Imagine there's no [Cmaj7]heaven[F]
+[C]It's easy [Cmaj7]if you [F]try
+[C]No hell [Cmaj7]below us[F]
+[C]Above us [Cmaj7]only [F]sky
 
-Imagine all the people
-Living for today...
+[F]Imagine [Am]all the [Dm]people[F]
+[G]Living for today...[G7]
 
-[C] - [Cmaj7] - [F]
+{comment: Verse 2}
+[C]Imagine there's no [Cmaj7]countries[F]
+[C]It isn't [Cmaj7]hard to [F]do
+[C]Nothing to kill or [Cmaj7]die for[F]
+[C]And no re[Cmaj7]ligion [F]too
 
-Imagine there's no countries
-It isn't hard to do
-Nothing to kill or die for
-And no religion too
+[F]Imagine [Am]all the [Dm]people[F]
+[G]Living life in peace...[G7]
 
-[F] - [Am] - [Dm] - [G] - [G7]
+{comment: Chorus}
+[F]You may [G]say I'm a [C]dreamer[E7]
+[F]But I'm [G]not the only [C]one[E7]
+[F]I hope some[G]day you'll [C]join us[E7]
+[F]And the [G]world will be as [C]one
 
-Imagine all the people
-Living life in peace...
+{comment: Verse 3}
+[C]Imagine no pos[Cmaj7]sessions[F]
+[C]I wonder [Cmaj7]if you [F]can
+[C]No need for greed or [Cmaj7]hunger[F]
+[C]A brother[Cmaj7]hood of [F]man
 
-[F] - [G] - [C] - [E7]
+[F]Imagine [Am]all the [Dm]people[F]
+[G]Sharing all the world...[G7]
 
-You may say I'm a dreamer
-But I'm not the only one
-I hope someday you'll join us
-And the world will be as one
-
-[C] - [Cmaj7] - [F]
-
-Imagine no possessions
-I wonder if you can
-No need for greed or hunger
-A brotherhood of man
-
-[F] - [Am] - [Dm] - [G] - [G7]
-
-Imagine all the people
-Sharing all the world...
-
-[F] - [G] - [C] - [E7]
-
-You may say I'm a dreamer
-But I'm not the only one
-I hope someday you'll join us
-And the world will live as one
+{comment: Chorus}
+[F]You may [G]say I'm a [C]dreamer[E7]
+[F]But I'm [G]not the only [C]one[E7]
+[F]I hope some[G]day you'll [C]join us[E7]
+[F]And the [G]world will live as [C]one
